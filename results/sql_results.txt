@@ -1,0 +1,45 @@
+
+=== Q1_fraud_vs_normal_count ===
+ Class prediction  tx_count
+     0 Legitimate    283253
+     1      Fraud       473
+
+=== Q2_amount_stats_by_class ===
+ Class prediction  total_amount  avg_amount  max_amount
+     0 Legitimate   25043410.29       88.41    25691.16
+     1      Fraud      58591.39      123.87     2125.87
+
+=== Q3_top_10_fraud_amounts ===
+    tx_id   Time  Amount prediction
+Row175384 122608 2125.87      Fraud
+  Row6932   9064 1809.68      Fraud
+Row248250 154278 1504.93      Fraud
+ Row88869  62467 1402.16      Fraud
+ Row81304  59011 1389.56      Fraud
+ Row95238  65385 1354.25      Fraud
+Row199180 133184 1335.00      Fraud
+ Row10648  18088 1218.89      Fraud
+Row248322 154309 1096.99      Fraud
+Row232390 147501  996.27      Fraud
+
+=== Q4_fraud_by_time_bucket ===
+ hour_bucket  total_tx  fraud_tx  fraud_rate_pct
+           0      3931       2.0           0.051
+           1      2213       2.0           0.090
+           2      1573      21.0           1.335
+           3      1818      13.0           0.715
+           4      1082       6.0           0.555
+           5      1679      11.0           0.655
+           6      1822       3.0           0.165
+           7      3366      23.0           0.683
+           8      5148       5.0           0.097
+           9      7841      15.0           0.191
+          10      8246       2.0           0.024
+          11      8474      43.0           0.507
+          12      7703       9.0           0.117
+          13      7565       9.0           0.119
+          14      8012      13.0           0.162
+
+=== Q5_join_integrity_check ===
+ fact_rows  matched_class  matched_trans
+    283726         283726         283726

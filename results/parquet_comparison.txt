@@ -1,0 +1,9 @@
+CSV vs Parquet Comparison (fact_trans)
+--------------------------------------
+CSV size      : 7.05 MB
+Parquet size  : 3.09 MB
+Size saving   : 56.1%
+
+CSV avg read  : 0.2538 s
+Parquet avg   : 0.0682 s
+Speedup       : 3.72x
